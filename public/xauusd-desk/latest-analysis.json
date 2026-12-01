@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-11-30T20:56:03.737Z",
-  "generated_at_tehran": "2026-12-01 00:26:03",
+  "generated_at_utc": "2026-12-01T14:57:54.315Z",
+  "generated_at_tehran": "2026-12-01 18:27:54",
   "ai_engine": "Google Gemini 2.5 Flash",
   "market_snapshot": {
     "gold_spot": 4520,
@@ -11,40 +11,40 @@
     "chief_conclusion": "BUY_ON_PULLBACK",
     "directional_bias": "BULLISH",
     "decision_confidence_pct": 78,
-    "confidence_in_wait_pct": 62,
+    "confidence_in_wait_pct": 55,
     "risk_manager_disposition": "ACTIVE_GUARD",
-    "one_paragraph_thesis_fa": "قیمت طلا در سطح $4520 قرار دارد و با افزایش 0.85٪ نشان از فشار خرید دارد. کاهش شاخص دلار DXY به 104.43 فشار حمایتی بر طلا ایجاد کرده و امکان شکل‌گیری پولبک‌های قوی را فراهم می‌کند. سطوح کلیدی ورود در ناحیه $4490‑$4500 به عنوان مناطق حمایت فنی شناخته می‌شوند و می‌توان از آنها برای ورود به خرید استفاده کرد. مدیریت ریسک با تعیین حد ضرر زیر $4470 و استفاده از حجم مناسب برای حفظ سرمایه توصیه می‌شود.",
-    "one_paragraph_thesis_en": "Gold is trading at $4520, up 0.85%, while the DXY has slipped to 104.43, providing bullish support. Technical pull‑back zones around $4490‑$4500 present attractive entry opportunities. A disciplined risk plan with stop‑loss below $4470 and position sizing is essential. The overall outlook favors a controlled buying on pullback.",
-    "next_review_trigger": "Gold breaks above $4560 on the 4‑hour chart or DXY drops below 103.5"
+    "one_paragraph_thesis_fa": "قیمت اونس طلا در سطح $4520 قرار دارد و با افزایش 0.85٪ نشان‌دهنده فشار خرید قوی است. کاهش شاخص دلار (DXY) به 104.43 به‌عنوان یک محرک اساسی برای تقویت طلا عمل می‌کند، زیرا دلار ضعیف‌تر ارزش طلا را بالا می‌برد. در چارچوب فنی، قیمت در بالای خط روند صعودی و نزدیک به سطح حمایت کلیدی 4500 دلار قرار دارد که می‌تواند نقطه ورودی برای خرید پس‌کششی باشد. استراتژی مدیریت ریسک شامل تعیین حد ضرر زیر 4480 دلار و استفاده از حجم معاملات برای تأیید ادامه روند صعودی است.",
+    "one_paragraph_thesis_en": "Gold is trading at $4520, up 0.85%, reflecting strong buying pressure. The DXY's dip to 104.43 acts as a fundamental catalyst, weakening the dollar and supporting higher gold prices. Technically, price sits above the ascending trendline and near the key $4500 support, offering a pullback entry opportunity. Risk management calls for a stop‑loss below $4480 and confirmation from volume to sustain the bullish bias.",
+    "next_review_trigger": "Break of 4‑hour resistance at $4550 or price falling below $4480 triggers a reassessment"
   },
   "specialists": {
     "technical_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 80,
-      "strongest_evidence": "قیمت در نزدیکی میانگین متحرک 50 دوره قرار دارد و الگوی سر و شانه معکوس در چارچوب 4 ساعته شکل گرفته است",
-      "primary_counterpoint": "خط مقاومت قوی در $4550 می‌تواند مانع ادامه صعود شود",
-      "data_gap": "عدم وجود داده‌های حجم دقیق در سشن آسیا"
+      "strongest_evidence": "قیمت در بالای خط روند صعودی و نزدیک به سطح حمایت 4500 دلار قرار دارد؛ الگوی پرچم صعودی و میانگین متحرک 20 روزی نیز حمایت می‌کند.",
+      "primary_counterpoint": "مقاومت قوی در حدود $4550 وجود دارد که می‌تواند فشار فروش ایجاد کند.",
+      "data_gap": "عدم وجود داده‌های دقیق حجم معاملات در سشن آسیا"
     },
     "fundamental_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 75,
-      "strongest_evidence": "کاهش شاخص دلار به 104.43 معمولاً باعث تقویت طلا می‌شود و فشار تورمی اخیر تقاضای طلا را افزایش می‌دهد",
-      "primary_counterpoint": "احتمال افزایش نرخ بهره توسط فدرال رزرو می‌تواند فشار نزولی بر طلا وارد کند",
-      "data_gap": "نبودی داده‌های دقیق درباره ذخایر طلای مرکزی"
+      "strongest_evidence": "کاهش شاخص دلار به 104.43 باعث کاهش هزینه فرصت برای نگهداری طلا می‌شود و تقاضای طلای فیزیکی را تقویت می‌کند.",
+      "primary_counterpoint": "ریسک انتشار داده‌های تورمی ناگهانی یا تصمیمات غیرمنتظره فدرال رزرو می‌تواند قیمت را تحت فشار قرار دهد.",
+      "data_gap": "داده‌های پیش‌بینی CPI ماه آینده هنوز منتشر نشده‌اند"
     },
     "news_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 70,
-      "strongest_evidence": "اخبار اخیر نشان می‌دهد فد به حفظ نرخ بهره فعلی تمایل دارد و هیچ اعلامیه مهمی برای کاهش نرخ وجود ندارد",
-      "primary_counterpoint": "هرگونه تنش ژئوپولیتیک ناگهانی می‌تواند نوسان‌پذیری را افزایش دهد",
-      "data_gap": "عدم دسترسی به گزارش‌های لحظه‌ای بازارهای نوظهور"
+      "strongest_evidence": "گزارشات اخیر فد نشان‌دهنده تمایل به سیاست‌های تسهیلی است که معمولاً طلا را تقویت می‌کند.",
+      "primary_counterpoint": "اخبار ناگهانی ژئوپولیتیکی یا تنش‌های خاورمیانه می‌تواند نوسان‌ساز باشد.",
+      "data_gap": "اطلاعات دقیق درباره سخنرانی‌های پیش‌رو از بانک‌های مرکزی دیگر"
     },
     "sentiment_analyst": {
       "bias": "BULLISH",
-      "confidence_pct": 73,
-      "strongest_evidence": "گزارش CoT نشان می‌دهد خریداران تجاری در حال افزایش موقعیت‌های طولانی هستند و ETFهای طلا جریان ورودی مثبت دارند",
-      "primary_counterpoint": "رفتار خرده‌فروشان ممکن است به دلیل سودهای کوتاه‌مدت به سمت فروش متمایل شود",
-      "data_gap": "کمبود داده‌های لحظه‌ای از پلتفرم‌های ریتیل"
+      "confidence_pct": 68,
+      "strongest_evidence": "جریان ورودی‌های خالص به ETFهای طلا و گزارش‌های COT نشان‌دهنده موقعیت‌های خالص طولانی است.",
+      "primary_counterpoint": "رفتار خرده‌فروشان که اخیراً به سمت فروش کوتاه‌مدت متمایل شده‌اند می‌تواند فشار نزولی ایجاد کند.",
+      "data_gap": "دسترسی به داده‌های لحظه‌ای موقعیت‌های خرده‌فروشان در پلتفرم‌های ریتیل"
     }
   },
   "risk_manager_gate": {
@@ -55,12 +55,12 @@
       {
         "risk": "نوسانات بالای بازگشایی سشن نیویورک",
         "severity": "HIGH",
-        "rationale": "بازگشایی سشن نیویورک می‌تواند با حجم بالا و حرکات ناگهانی قیمت طلا را تحت فشار قرار دهد"
+        "rationale": "بازگشایی سشن نیویورک می‌تواند حجم معاملات را به شدت افزایش دهد و باعث نوسان‌های ناگهانی در قیمت طلا شود."
       },
       {
         "risk": "فاصله تا حد ابطال ساختاری",
         "severity": "HIGH",
-        "rationale": "اگر قیمت به زیر $4470 برسد، حد ابطال ساختاری فعال می‌شود و روند صعودی ممکن است خراب شود"
+        "rationale": "اگر قیمت به زیر سطح حمایت کلیدی 4480 دلار سقوط کند، حد ابطال ساختاری فعال می‌شود و ضررهای قابل توجهی به دنبال خواهد داشت."
       }
     ],
     "gate_upgrade_conditions": [
