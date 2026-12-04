@@ -1,29 +1,29 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03 21:25:52",
+    "generated_at": "2026-12-04 13:38:40",
     "timezone": "Asia/Tehran (UTC+03:30)",
     "ai_engine": "Google Gemini 2.5 Flash",
     "fear_and_greed": {
-      "score": 13,
+      "score": 6,
       "classification": "Extreme Fear"
     },
     "cftc_sync": "Official US CFTC Socrata Open API (Live)",
     "market_quotes_sync": "Yahoo Finance & Global Real-time Feeds (Live)",
     "macro_regime": "Risk-Off / Defensive Flight",
-    "macro_summary_fa": "با توجه به شاخص Fear & Greed که تنها 13 از 100 امتیاز را نشان می‌دهد، بازار در حالت اضطراب شدید و تمایل به حفظ سرمایه است. جریان نقدینگی نهادی به سمت دارایی‌های امن مانند طلا متمایل شده؛ در حالی که جفت‌های ارزی اصلی به‌ویژه EUR/USD و GBP/USD تحت فشار فروش نهادی قرار دارند و نشان از خروج سرمایه از ارزهای پایه به سمت دلار دارند. این وضعیت نشانگر یک دوره Risk‑Off است که سرمایه‌گذاران به دنبال پناهگاهی با ریسک کم می‌گردند و نقدینگی به سمت دارایی‌های ذخیره‌سازی ارزش می‌چرخد.",
-    "macro_summary_en": "The Fear & Greed Index at 13 signals extreme fear, indicating a pronounced risk‑off environment. Institutional liquidity is flowing into safe‑haven assets like gold, while major currency pairs such as EUR/USD and GBP/USD are under heavy short pressure, reflecting a flight from risk assets to the dollar. Overall, the market is in a defensive flight regime with capital seeking low‑risk stores of value."
+    "macro_summary_fa": "شاخص ترس و طمع با 6 از 100 نشان‌دهنده اضطراب شدید بازار و تمایل سرمایه‌گذاران به پرهیز از ریسک است. جریان‌های نهادی نشان می‌دهد که طلا (XAUUSD) با 157,349 قرارداد خالص طولانی و 82٪ درصد طولانی، به عنوان دارایی امن تجمع می‌کند؛ در حالی که EURUSD، GBPUSD و USDJPY به‌صورت خالص کوتاه هستند که نشان از فروش گسترده ارزهای پایه در مقابل دلار دارد. این ترکیب نشان‌دهنده خروج نقدینگی از دارایی‌های ریسکی، تقویت موضع دلار و جستجوی پناهگاه‌های امن است، که به‌طور کلی یک فاز «Risk‑Off» و پرواز دفاعی را توصیف می‌کند.",
+    "macro_summary_en": "The Fear & Greed Index at 6 signals extreme market anxiety, prompting investors to flee risk. Institutional data shows heavy net long positions in gold (157k contracts, 82% long) as a safe‑haven accumulation, while EURUSD, GBPUSD and USDJPY are net short, reflecting broad selling of risk assets against the dollar. This mix indicates liquidity outflows from risky assets, a strengthening dollar, and a defensive, risk‑off macro regime."
   },
   "pairs": {
     "XAUUSD": {
       "symbol": "XAUUSD",
       "name": "Gold / US Dollar",
-      "updatedAt": "2026-12-03 21:25:52",
-      "price": 3773.5,
-      "priceMove": 2.94,
+      "updatedAt": "2026-12-04 13:38:40",
+      "price": 3660.4,
+      "priceMove": -0.15,
       "overallBullish": 77,
       "overallBearish": 23,
       "sentimentStatus": "انباشت سنگین نهادی",
-      "fearGreedIndex": 13,
+      "fearGreedIndex": 6,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 54,
       "retailShort": 46,
@@ -33,8 +33,8 @@
       "cotNetPositions": 157349,
       "cotWeeklyChange": -8783,
       "cotReportDate": "2026-11-24",
-      "aiSmartMoneyVerdict": "نهادهای بزرگ با 157,349 قرارداد خالص طولانی و 82٪ موقعیت‌های طولانی، به‌وضوح در حال انباشت طلا هستند و قیمت 2.94٪ افزایش یافته است؛ این نشان از تمایل قوی پول هوشمند به سمت دارایی امن دارد.",
-      "contrarianWarning": "اگر طلا به سطوح مقاومت کلیدی نزدیک شود، احتمال اصلاح کوتاه‌مدت برای جذب سود وجود دارد؛ بنابراین مراقب بازگشت جزئی باشید.",
+      "aiSmartMoneyVerdict": "نهادها با 157,349 قرارداد خالص طولانی و 82٪ درصد طولانی، نشانگر انباشت سنگین نهادی در طلا هستند؛ این فشار خرید در کنار حرکت منفی خفیف قیمت، نشان می‌دهد که بازار در حال انتظار برای نقطه شکست است.",
+      "contrarianWarning": "اگر قیمت ادامه به کاهش دهد، این انباشت می‌تواند به فشار فروش شدید تبدیل شود؛ بنابراین سرمایه‌گذاران باید مراقب برگشت ناگهانی باشند.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -65,13 +65,13 @@
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
-      "updatedAt": "2026-12-03 21:25:52",
-      "price": 1.0813,
-      "priceMove": -1.45,
+      "updatedAt": "2026-12-04 13:38:40",
+      "price": 1.0805,
+      "priceMove": -1.17,
       "overallBullish": 40,
       "overallBearish": 60,
       "sentimentStatus": "اصلاح نزولی نهادی",
-      "fearGreedIndex": 13,
+      "fearGreedIndex": 6,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 66,
       "retailShort": 34,
@@ -81,8 +81,8 @@
       "cotNetPositions": -122904,
       "cotWeeklyChange": 19806,
       "cotReportDate": "2026-11-24",
-      "aiSmartMoneyVerdict": "نهادها با موقعیت خالص منفی 122,904 قرارداد و تنها 40٪ طولانی، به‌وضوح در حال فروش یورو در مقابل دلار هستند؛ قیمت 1.45٪ کاهش یافته است که نشانگر فشار فروش نهادی می‌باشد.",
-      "contrarianWarning": "در صورت بازگشت ریسک به بازار، یورو ممکن است به‌سرعت بازدهی کند؛ بنابراین توجه به نشانه‌های بازگشت ریسک‑آن مهم است.",
+      "aiSmartMoneyVerdict": "نهادها با موقعیت خالص منفی 122,904 قرارداد و تنها 40٪ درصد طولانی، فشار فروش قوی بر یورو نشان می‌دهند؛ کاهش 1.17٪ قیمت این روند را تأیید می‌کند.",
+      "contrarianWarning": "در صورت کاهش سریع موقعیت‌های کوتاه نهادها، ممکن است اصلاح کوتاه‌مدت صعودی رخ دهد؛ بنابراین مخالفین باید به نشانه‌های بازگشت توجه کنند.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -113,13 +113,13 @@
     "GBPUSD": {
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
-      "updatedAt": "2026-12-03 21:25:52",
-      "price": 1.2966,
-      "priceMove": -1.08,
+      "updatedAt": "2026-12-04 13:38:40",
+      "price": 1.2922,
+      "priceMove": -1.33,
       "overallBullish": 39,
       "overallBearish": 61,
       "sentimentStatus": "فشار عرضه",
-      "fearGreedIndex": 13,
+      "fearGreedIndex": 6,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 52,
       "retailShort": 48,
@@ -129,8 +129,8 @@
       "cotNetPositions": -36613,
       "cotWeeklyChange": -4309,
       "cotReportDate": "2026-11-24",
-      "aiSmartMoneyVerdict": "نهادها با 36,613 قرارداد خالص منفی و 39٪ طولانی، فشار فروش بر پوند را تقویت کرده‌اند؛ قیمت 1.08٪ کاهش یافته است که نشان از فشار عرضه دارد.",
-      "contrarianWarning": "اگر فشار ریسک‑آف کاهش یابد، پوند می‌تواند به‌سرعت بازدهی کند؛ لذا مراقب نشانه‌های بازگشت سرمایه به ارزهای خطرپذیر باشید.",
+      "aiSmartMoneyVerdict": "نهادها با موقعیت خالص منفی 36,613 قرارداد و 39٪ درصد طولانی، فشار فروش بر پوند را نشان می‌دهند؛ کاهش 1.33٪ قیمت این فشار را تقویت می‌کند.",
+      "contrarianWarning": "اگر نهادها به‌سرعت به سمت موقعیت‌های طولانی بازگردند، پوند می‌تواند به سرعت بازسازی شود؛ لذا هشدار خلاف‌جهت برای معامله‌گران کوتاه‌مدت ضروری است.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -161,13 +161,13 @@
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "US Dollar / Japanese Yen",
-      "updatedAt": "2026-12-03 21:25:52",
-      "price": 160.809,
-      "priceMove": 0.96,
+      "updatedAt": "2026-12-04 13:38:40",
+      "price": 161.013,
+      "priceMove": 0.91,
       "overallBullish": 68,
       "overallBearish": 32,
       "sentimentStatus": "حفظ روند صعودی کری‌ترید",
-      "fearGreedIndex": 13,
+      "fearGreedIndex": 6,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 32,
       "retailShort": 68,
@@ -177,8 +177,8 @@
       "cotNetPositions": -139718,
       "cotWeeklyChange": -23401,
       "cotReportDate": "2026-11-24",
-      "aiSmartMoneyVerdict": "اگرچه خالص موقعیت منفی 139,718 قرارداد است، اما 65٪ موقعیت‌های نهادی طولانی‌اند؛ این ترکیب نشان می‌دهد پول هوشمند به‌صورت کلی تمایل به حفظ روند صعودی دلار/ین دارد و قیمت 0.96٪ رشد کرده است.",
-      "contrarianWarning": "وجود خالص کوتاه ممکن نشانگر ریسک اصلاح در صورت ادامه فشار فروش باشد؛ بنابراین در صورت تشدید فروش‌های کوتاه‌مدت، احتمال بازگشت نزولی وجود دارد.",
+      "aiSmartMoneyVerdict": "نهادها با موقعیت خالص منفی 139,718 قرارداد اما 65٪ درصد طولانی، تمایل به خرید دلار در مقابل ین دارند؛ افزایش 0.91٪ قیمت نشان‌دهنده ادامه روند صعودی است.",
+      "contrarianWarning": "اگر نهادها موقعیت‌های کوتاه خود را به‌سرعت ببندند، فشار فروش می‌تواند به اصلاح منجر شود؛ بنابراین مراقب برگشت ناگهانی باشید.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
