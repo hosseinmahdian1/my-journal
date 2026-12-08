@@ -1,29 +1,29 @@
 {
   "metadata": {
-    "generated_at": "2026-12-08 01:01:05",
+    "generated_at": "2026-12-08 13:45:43",
     "timezone": "Asia/Tehran (UTC+03:30)",
     "ai_engine": "Google Gemini 2.5 Flash",
     "fear_and_greed": {
-      "score": 6,
+      "score": 7,
       "classification": "Extreme Fear"
     },
     "cftc_sync": "Official US CFTC Socrata Open API (Live)",
     "market_quotes_sync": "Yahoo Finance & Global Real-time Feeds (Live)",
     "macro_regime": "Risk-Off / Defensive Flight",
-    "macro_summary_fa": "با توجه به شاخص ترس و طمع که در سطح 6 از 100 قرار دارد، بازار در حالت اضطراب شدید است و سرمایه‌گذاران به سمت دارایی‌های امن می‌گرایند. خالص طولانی قراردادهای نهادی در طلا (151,238) و درصد بالای 79٪ طولانی نهادی نشان‌دهنده جذب شدید نقدینگی به طلا به عنوان پناهگاه امن است، در حالی که جفت‌ارزهای اصلی (EURUSD، GBPUSD، USDJPY) خالص کوتاه‌تری دارند و درصد طولانی نهادی در آنها پایین‌تر یا در حدود 65٪ برای USDJPY است. این ترکیب نشان از خروج سرمایه از دارایی‌های ریسک‌پذیر، فشار فروش در ارزهای پایه و گسترش نقدینگی به سمت طلا و دلار آمریکا دارد، که به وضوح یک فاز Risk‑Off و پرواز دفاعی را نشان می‌دهد.",
-    "macro_summary_en": "The Fear & Greed Index at 6 signals extreme fear, prompting investors to flee risk assets and seek safe havens. Institutional net long positions in gold (151,238 contracts, 79% long) indicate a strong inflow of liquidity into XAUUSD, while major currency pairs show net short bias and lower institutional long percentages, except USDJPY where institutions remain relatively long. Overall, capital is withdrawing from risk‑on currencies, reinforcing a clear Risk‑Off, defensive flight regime."
+    "macro_summary_fa": "با توجه به شاخص ترس و طمع 7/100 که نشانگر ترس شدید در بازار است، سرمایه‌گذاران نهادی به سمت دارایی‌های امن مانند طلا رفته‌اند؛ در حالی که در جفت‌ارزهای اصلی (EURUSD، GBPUSD، USDJPY) موقعیت‌های خالص کوتاه و کاهش جزئی قیمت‌ها نشان‌دهنده خروج سرمایه از ارزهای پایه و جستجوی پناهگاه‌های امن می‌باشد. این جریان نقدینگی نشانگر یک فاز ریسک‌گریزی قوی و گسترش نقدینگی محدود به دارایی‌های امن است.",
+    "macro_summary_en": "Given the extreme fear indicated by a 7/100 Fear & Greed Index, institutional capital is flocking to safe‑haven assets like gold while taking net short positions in major currency pairs, resulting in modest price declines. This reflects a strong risk‑off environment with liquidity concentrating in safe assets."
   },
   "pairs": {
     "XAUUSD": {
       "symbol": "XAUUSD",
       "name": "Gold / US Dollar",
-      "updatedAt": "2026-12-08 01:01:05",
-      "price": 3802.7,
-      "priceMove": 3.35,
+      "updatedAt": "2026-12-08 13:45:43",
+      "price": 3807.2,
+      "priceMove": 0.96,
       "overallBullish": 74,
       "overallBearish": 26,
       "sentimentStatus": "انباشت سنگین نهادی",
-      "fearGreedIndex": 6,
+      "fearGreedIndex": 7,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 54,
       "retailShort": 46,
@@ -33,8 +33,8 @@
       "cotNetPositions": 151238,
       "cotWeeklyChange": -6111,
       "cotReportDate": "2026-12-01",
-      "aiSmartMoneyVerdict": "نهادها به طور قابل توجهی در طلا خالص طولانی 151,238 قرارداد دارند و 79٪ از این موقعیت‌ها توسط سرمایه‌گذاران نهادی است؛ این نشان از انباشت سنگین نقدینگی در طلا و ادامه روند صعودی قوی دارد.",
-      "contrarianWarning": "اگرچه قیمت طلا در 24 ساعت 3.35٪ افزایش یافته، ممکن است فشار فروش کوتاه‌مدت از سوی معامله‌گران تکنیکال پس از این جهش رخ دهد؛ بنابراین مراقب بازگشت جزئی باشید.",
+      "aiSmartMoneyVerdict": "نهادهای بزرگ با 151,238 قرارداد خالص طولانی و 79٪ نسبت طولانی‌های نهادی، به شدت در حال انباشت طلا هستند؛ این نشان از اعتماد به حفظ ارزش طلا در برابر ریسک‌های بازار دارد.",
+      "contrarianWarning": "با وجود افزایش 0.96٪ قیمت، سطح خالص طولانی بسیار بالا می‌تواند نشانگر فشار خرید بیش از حد باشد؛ در صورت ادامه ترس بازار، امکان اصلاح کوتاه‌مدت وجود دارد.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -65,13 +65,13 @@
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
-      "updatedAt": "2026-12-08 01:01:05",
-      "price": 1.0873,
-      "priceMove": -0.09,
+      "updatedAt": "2026-12-08 13:45:43",
+      "price": 1.0854,
+      "priceMove": -0.04,
       "overallBullish": 42,
       "overallBearish": 58,
       "sentimentStatus": "اصلاح نزولی نهادی",
-      "fearGreedIndex": 6,
+      "fearGreedIndex": 7,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 66,
       "retailShort": 34,
@@ -81,8 +81,8 @@
       "cotNetPositions": -95094,
       "cotWeeklyChange": 27810,
       "cotReportDate": "2026-12-01",
-      "aiSmartMoneyVerdict": "نهادها خالص کوتاه 95,094 قرارداد در EURUSD دارند و تنها 42٪ از موقعیت‌ها طولانی هستند؛ این نشان از تمایل فروش ارز یورو در مقابل دلار و فشار نزولی ادامه‌دار دارد.",
-      "contrarianWarning": "با وجود فشار فروش، اگر دلار آمریکا به‌سرعت تقویت نشود، ممکن است یک بازگشت کوتاه‌مدت به سمت تعادل رخ دهد؛ بنابراین به نشانه‌های بازگشت توجه کنید.",
+      "aiSmartMoneyVerdict": "نهادها با -95,094 قرارداد خالص کوتاه و تنها 42٪ نسبت طولانی‌های نهادی، به تدریج در حال کاهش موقعیت‌های خرید یورو در مقابل دلار هستند؛ این نشان از فشار فروش است.",
+      "contrarianWarning": "اگرچه حرکت قیمت تنها -0.04٪ است، اما حجم کوتاه‌سازی نهادی می‌تواند نشانگر ادامه نزول در صورت تشدید ترس بازار باشد؛ بنابراین مراقب فشار فروش باشید.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -113,13 +113,13 @@
     "GBPUSD": {
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
-      "updatedAt": "2026-12-08 01:01:05",
+      "updatedAt": "2026-12-08 13:45:43",
       "price": 1.2996,
-      "priceMove": -0.35,
+      "priceMove": -0.15,
       "overallBullish": 39,
       "overallBearish": 61,
       "sentimentStatus": "فشار عرضه",
-      "fearGreedIndex": 6,
+      "fearGreedIndex": 7,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 52,
       "retailShort": 48,
@@ -129,8 +129,8 @@
       "cotNetPositions": -36015,
       "cotWeeklyChange": 598,
       "cotReportDate": "2026-12-01",
-      "aiSmartMoneyVerdict": "نهادها خالص کوتاه 36,015 قرارداد در GBPUSD دارند و تنها 39٪ طولانی هستند؛ این نشان از فشار عرضه بر پوند و احتمال ادامه نزول یا تثبیت در سطوح پایین‌تر دارد.",
-      "contrarianWarning": "اگر فشار فروش بیش از حد شود، ممکن است پوند به‌سرعت به سطوح حمایتی واکنش نشان دهد؛ بنابراین به نشانه‌های بازگشت صعودی کوتاه‌مدت دقت کنید.",
+      "aiSmartMoneyVerdict": "نهادها با -36,015 قرارداد خالص کوتاه و 39٪ نسبت طولانی‌های نهادی، فشار فروش ملایمی بر پوند اعمال کرده‌اند؛ این نشان از تمایل به کاهش پوند در برابر دلار است.",
+      "contrarianWarning": "کاهش 0.15٪ قیمت همراه با موقعیت کوتاه می‌تواند فرصتی برای خریداران کوتاه‌مدت باشد؛ اما ریسک ادامه فشار فروش وجود دارد.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
@@ -161,13 +161,13 @@
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "US Dollar / Japanese Yen",
-      "updatedAt": "2026-12-08 01:01:05",
-      "price": 160.382,
-      "priceMove": 0.48,
+      "updatedAt": "2026-12-08 13:45:43",
+      "price": 160.546,
+      "priceMove": -0.1,
       "overallBullish": 68,
       "overallBearish": 32,
       "sentimentStatus": "حفظ روند صعودی کری‌ترید",
-      "fearGreedIndex": 6,
+      "fearGreedIndex": 7,
       "fearGreedStatus": "Extreme Fear",
       "retailLong": 32,
       "retailShort": 68,
@@ -177,8 +177,8 @@
       "cotNetPositions": -90615,
       "cotWeeklyChange": 49103,
       "cotReportDate": "2026-12-01",
-      "aiSmartMoneyVerdict": "اگرچه خالص کوتاه 90,615 قرارداد وجود دارد، اما 65٪ از موقعیت‌ها توسط نهادها طولانی است؛ این ترکیب نشان از حمایت نهادها برای دلار در مقابل ین و حفظ روند صعودی جزئی دارد.",
-      "contrarianWarning": "رشد 0.48٪ در 24 ساعت می‌تواند به‌سرعت به‌دست‌آوردن سود توسط معامله‌گران کوتاه‌مدت منجر شود؛ در صورت فشار فروش ناگهانی، اصلاح کوتاه‌مدت محتمل است.",
+      "aiSmartMoneyVerdict": "نهادها با -90,615 قرارداد خالص کوتاه اما 65٪ نسبت طولانی‌های نهادی، نشان می‌دهند که اگرچه موقعیت کلی کوتاه است، اما تمایل به طولانی‌سازی دلار نسبت به ین قوی است؛ این می‌تواند حمایت صعودی برای USDJPY باشد.",
+      "contrarianWarning": "کاهش جزئی -0.1٪ قیمت می‌تواند نشانگر اصلاح کوتاه‌مدت باشد؛ اگر ترس بازار ادامه یابد، ممکن است فشار فروش بر ین افزایشی شود.",
       "sources": [
         {
           "name": "CFTC Official CoT Report",
