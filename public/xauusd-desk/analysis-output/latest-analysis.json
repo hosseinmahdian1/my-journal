@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-10T19:20:13.485Z",
-  "generated_at_tehran": "2026-12-10 22:50:13",
+  "generated_at_utc": "2026-12-11T10:00:10.297Z",
+  "generated_at_tehran": "2026-12-11 13:30:10",
   "ai_engine": "Google Gemini 2.5 Flash",
   "market_snapshot": {
     "gold_spot": 4520,
-    "dxy": 105.56,
+    "dxy": 105.08,
     "us10y": 4.18
   },
   "executive_decision": {
     "chief_conclusion": "BUY_ON_PULLBACK",
     "directional_bias": "BULLISH",
     "decision_confidence_pct": 78,
-    "confidence_in_wait_pct": 62,
+    "confidence_in_wait_pct": 60,
     "risk_manager_disposition": "ACTIVE_GUARD",
-    "one_paragraph_thesis_fa": "قیمت طلا در سطح $4520 قرار دارد و با افزایش 0.85٪ نشان‌دهنده فشار خرید است. کاهش شاخص دلار DXY به 105.56 فشار صعودی بر طلا ایجاد کرده و حمایت‌های کلیدی در حدود $4500 و $4475 قابل توجه هستند. ورود در پولبک به سطوح $4525‑$4535 می‌تواند فرصت مناسبی باشد، به شرط مدیریت ریسک با توقف ضرر زیر $4490 و نسبت ریسک‑پاداش حداقل 1:2. در صورت شکست این سطوح، انتظار بازگشت به سمت $4470 می‌باشد.",
-    "one_paragraph_thesis_en": "Gold trades at $4520, up 0.85%, buoyed by a weaker DXY at 105.56. Key support lies around $4500‑$4475, offering pull‑back entry zones near $4525‑$4535. Risk is managed with stops below $4490 and a minimum 1:2 reward‑to‑risk; a break below would signal a retreat toward $4470.",
-    "next_review_trigger": "Gold breaks above $4560 on the 4‑hour chart with volume confirmation"
+    "one_paragraph_thesis_fa": "قیمت طلا در سطح 4520 دلار قرار دارد و با افزایش 0.85٪ نشان از فشار خرید دارد. کاهش شاخص دلار DXY به 105.08 فشار حمایتی بر طلا ایجاد کرده و باعث تقویت روند صعودی می‌شود. در چارچوب فنی، سطوح کلیدی مقاومت در 4550 دلار و حمایت مهم در 4475 دلار قابل توجه هستند؛ در صورت بازگشت به ناحیه 4475‑4500 دلار می‌توان به صورت خرید در پولبک وارد شد. مدیریت ریسک با تعیین حد ضرر زیر 4450 دلار و استفاده از حجم کوچک در سشن لندن توصیه می‌شود.",
+    "one_paragraph_thesis_en": "Gold is trading at $4520, up 0.85%, while the DXY has slipped to 105.08, underpinning bullish pressure. Technical analysis shows a strong support zone around $4475‑$4500, offering a pull‑back entry opportunity. A cautious risk plan sets stop‑loss below $4450 and scales in during the London session. Overall, the bias remains bullish with a buy‑on‑pullback stance.",
+    "next_review_trigger": "Gold breaks below $4470 support or DXY rises above 106"
   },
   "specialists": {
     "technical_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 80,
-      "strongest_evidence": "قیمت در نزدیکی سطح حمایت 4500 دلار قرار دارد و الگوی شمعی صعودی شکل گرفته است",
-      "primary_counterpoint": "نقطه ضعف: نزدیک شدن به مقاومت 4550 دلار که می‌تواند فشار فروش ایجاد کند",
+      "strongest_evidence": "قیمت در نزدیکی میانگین متحرک 50‑دوره قرار دارد و الگوی شمعی برگشت صعودی در بازه 4520‑4550 مشاهده می‌شود.",
+      "primary_counterpoint": "نقطه ضعف: نزدیک شدن به مقاومت 4550 که می‌تواند فشار فروش ایجاد کند.",
       "data_gap": "عدم وجود داده‌های حجم دقیق در سشن آسیا"
     },
     "fundamental_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 75,
-      "strongest_evidence": "کاهش شاخص دلار به 105.56 باعث فشار صعودی بر طلا می‌شود و تقاضای امن را تقویت می‌کند",
-      "primary_counterpoint": "ریسک فاندامنتال: احتمال افزایش نرخ بهره توسط فدرال رزرو می‌تواند فشار نزولی ایجاد کند",
-      "data_gap": "عدم وجود داده‌های دقیق درباره ذخایر طلا و جریان‌های عرضه"
+      "strongest_evidence": "کاهش DXY به 105.08 باعث کاهش هزینه فرصت برای نگهداری طلا می‌شود و تقاضای سرمایه‌گذاری را تقویت می‌کند.",
+      "primary_counterpoint": "ریسک فاندامنتال: احتمال افزایش نرخ بهره توسط فدرال رزرو در جلسه بعدی می‌تواند طلا را تحت فشار قرار دهد.",
+      "data_gap": "عدم دسترسی به داده‌های دقیق انتظارات تورم ماه آینده"
     },
     "news_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 70,
-      "strongest_evidence": "اخبار اخیر فد نشان‌دهنده تمایل به سیاست‌های تسهیلی و عدم افزایش ناگهانی نرخ بهره است",
-      "primary_counterpoint": "ریسک خبری نوسان‌ساز: انتشار داده‌های تورم غیرمنتظره می‌تواند ناگهانی بازار را تکان دهد",
-      "data_gap": "کمبود اطلاعات درباره تصمیمات فوری فد در هفته جاری"
+      "strongest_evidence": "اخبار اخیر نشان می‌دهد فد به حفظ سیاست پولی تسهیلی ادامه می‌دهد و هیچ اعلان مهمی در خصوص تورم منتشر نشده است.",
+      "primary_counterpoint": "ریسک خبری نوسان‌ساز: احتمال انتشار داده‌های شغل آمریکا که می‌تواند نگرانی‌های تورمی را زنده کند.",
+      "data_gap": "کمبود اطلاعات فوری درباره تصمیمات فد در جلسه روز دوشنبه"
     },
     "sentiment_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 68,
-      "strongest_evidence": "گزارش CoT نشان‌دهنده افزایش موقعیت‌های خالص طولانی توسط معامله‌گران بزرگ و جریان مثبت ETFها",
-      "primary_counterpoint": "رفتار خرده‌فروشی: افزایش فروش کوتاه‌مدت در بازارهای خرده‌فروشی می‌تواند فشار نزولی موقت ایجاد کند",
-      "data_gap": "عدم دسترسی به داده‌های لحظه‌ای ETF و حجم معاملات خرده‌فروشی"
+      "strongest_evidence": "گزارش CoT نشان می‌دهد خریداران بزرگ در موقعیت‌های طولانی طلا افزایش یافته‌اند و ETFهای طلا جریان ورودی دارند.",
+      "primary_counterpoint": "رفتار خرده‌فروشی: خرده‌فروشان ممکن است به دلیل سود کوتاه‌مدت پس از رسیدن به سطوح هدف فروش کنند.",
+      "data_gap": "عدم وجود داده‌های لحظه‌ای از پوزیشن‌های خرده‌فروشی"
     }
   },
   "risk_manager_gate": {
@@ -55,9 +55,13 @@
       {
         "risk": "نوسانات بالای بازگشایی سشن نیویورک",
         "severity": "HIGH",
-        "rationale": "بازگشایی سشن نیویورک می‌تواند با حجم بالا و حرکات ناگهانی قیمت طلا را تحت فشار قرار دهد"
+        "rationale": "بازگشایی سشن نیویورک می‌تواند با حجم بالا و حرکات ناگهانی قیمت طلا را تحت فشار قرار دهد."
       },
-      "{\"risk\":\"فاصله تا حد ابطال ساختاری\",\"severity\":\"HIGH\",\"rationale\":\"قیمت هنوز فاصله قابل توجهی تا حد ابطال ساختاری در حدود $4450 دارد که در صورت شکست می‌تواند ریسک بزرگ ایجاد کند\"}"
+      {
+        "risk": "فاصله تا حد ابطال ساختاری",
+        "severity": "HIGH",
+        "rationale": "اگر قیمت به زیر سطح 4450 دلار سقوط کند، حد ابطال ساختاری در چارچوب 4‑ساعته شکسته می‌شود."
+      }
     ],
     "gate_upgrade_conditions": [
       "تثبیت کندل ۴ ساعته بالای مقاومت کلیدی",
