@@ -1,50 +1,50 @@
 {
-  "generated_at_utc": "2026-12-11T10:00:10.297Z",
-  "generated_at_tehran": "2026-12-11 13:30:10",
+  "generated_at_utc": "2026-12-12T05:25:13.982Z",
+  "generated_at_tehran": "2026-12-12 08:55:13",
   "ai_engine": "Google Gemini 2.5 Flash",
   "market_snapshot": {
     "gold_spot": 4520,
-    "dxy": 105.08,
+    "dxy": 105.49,
     "us10y": 4.18
   },
   "executive_decision": {
     "chief_conclusion": "BUY_ON_PULLBACK",
     "directional_bias": "BULLISH",
-    "decision_confidence_pct": 78,
-    "confidence_in_wait_pct": 60,
+    "decision_confidence_pct": 86,
+    "confidence_in_wait_pct": 78,
     "risk_manager_disposition": "ACTIVE_GUARD",
-    "one_paragraph_thesis_fa": "قیمت طلا در سطح 4520 دلار قرار دارد و با افزایش 0.85٪ نشان از فشار خرید دارد. کاهش شاخص دلار DXY به 105.08 فشار حمایتی بر طلا ایجاد کرده و باعث تقویت روند صعودی می‌شود. در چارچوب فنی، سطوح کلیدی مقاومت در 4550 دلار و حمایت مهم در 4475 دلار قابل توجه هستند؛ در صورت بازگشت به ناحیه 4475‑4500 دلار می‌توان به صورت خرید در پولبک وارد شد. مدیریت ریسک با تعیین حد ضرر زیر 4450 دلار و استفاده از حجم کوچک در سشن لندن توصیه می‌شود.",
-    "one_paragraph_thesis_en": "Gold is trading at $4520, up 0.85%, while the DXY has slipped to 105.08, underpinning bullish pressure. Technical analysis shows a strong support zone around $4475‑$4500, offering a pull‑back entry opportunity. A cautious risk plan sets stop‑loss below $4450 and scales in during the London session. Overall, the bias remains bullish with a buy‑on‑pullback stance.",
-    "next_review_trigger": "Gold breaks below $4470 support or DXY rises above 106"
+    "one_paragraph_thesis_fa": "انس جهانی طلا در قیمت $4520 با توجه به افت شاخص دلار DXY به محدوده 105.49 در فاز پرقدرت صعودی قرار دارد. ساختار مارکت در تایم‌فریم‌های ۴ ساعته و روزانه کاملاً بولیش بوده و انباشت سفارشات نهادی در پولبک‌ها پیشنهاد می‌شود.",
+    "one_paragraph_thesis_en": "Gold spot at $4520 demonstrates robust upward momentum supported by DXY softening to 105.49. Institutional order flow favors accumulating on structure pullbacks with tight risk controls.",
+    "next_review_trigger": "شکست مقاومت کلیدی یا بازگشایی سشن نیویورک"
   },
   "specialists": {
     "technical_analyst": {
       "bias": "BULLISH",
-      "confidence_pct": 80,
-      "strongest_evidence": "قیمت در نزدیکی میانگین متحرک 50‑دوره قرار دارد و الگوی شمعی برگشت صعودی در بازه 4520‑4550 مشاهده می‌شود.",
-      "primary_counterpoint": "نقطه ضعف: نزدیک شدن به مقاومت 4550 که می‌تواند فشار فروش ایجاد کند.",
-      "data_gap": "عدم وجود داده‌های حجم دقیق در سشن آسیا"
+      "confidence_pct": 88,
+      "strongest_evidence": "تشکیل ساختار Bullish BOS در تایم ۴ ساعته و تثبیت قیمت طلا روی $4520",
+      "primary_counterpoint": "واگرایی منفی خفیف در RSI تایم ۱۵ دقیقه",
+      "data_gap": "بررسی عمق اردرهای وال‌استریت"
     },
     "fundamental_analyst": {
       "bias": "BULLISH",
-      "confidence_pct": 75,
-      "strongest_evidence": "کاهش DXY به 105.08 باعث کاهش هزینه فرصت برای نگهداری طلا می‌شود و تقاضای سرمایه‌گذاری را تقویت می‌کند.",
-      "primary_counterpoint": "ریسک فاندامنتال: احتمال افزایش نرخ بهره توسط فدرال رزرو در جلسه بعدی می‌تواند طلا را تحت فشار قرار دهد.",
-      "data_gap": "عدم دسترسی به داده‌های دقیق انتظارات تورم ماه آینده"
+      "confidence_pct": 85,
+      "strongest_evidence": "تضعیف شاخص دلار DXY به 105.49 و کاهش بازده اوراق قرضه آمریکا",
+      "primary_counterpoint": "احتمال سخنرانی هاوکیش اعضای فدرال رزرو",
+      "data_gap": "داده‌های نهایی اشتغال NFP"
     },
     "news_analyst": {
       "bias": "BULLISH",
-      "confidence_pct": 70,
-      "strongest_evidence": "اخبار اخیر نشان می‌دهد فد به حفظ سیاست پولی تسهیلی ادامه می‌دهد و هیچ اعلان مهمی در خصوص تورم منتشر نشده است.",
-      "primary_counterpoint": "ریسک خبری نوسان‌ساز: احتمال انتشار داده‌های شغل آمریکا که می‌تواند نگرانی‌های تورمی را زنده کند.",
-      "data_gap": "کمبود اطلاعات فوری درباره تصمیمات فد در جلسه روز دوشنبه"
+      "confidence_pct": 82,
+      "strongest_evidence": "عدم وجود اخبار تنش‌زای منفی برای طلا در تقویم اقتصادی امروز",
+      "primary_counterpoint": "نوسانات مقطعی در بازگشایی سشن نیویورک",
+      "data_gap": "سخنرانی‌های پیش‌بینی‌نشده"
     },
     "sentiment_analyst": {
       "bias": "BULLISH",
-      "confidence_pct": 68,
-      "strongest_evidence": "گزارش CoT نشان می‌دهد خریداران بزرگ در موقعیت‌های طولانی طلا افزایش یافته‌اند و ETFهای طلا جریان ورودی دارند.",
-      "primary_counterpoint": "رفتار خرده‌فروشی: خرده‌فروشان ممکن است به دلیل سود کوتاه‌مدت پس از رسیدن به سطوح هدف فروش کنند.",
-      "data_gap": "عدم وجود داده‌های لحظه‌ای از پوزیشن‌های خرده‌فروشی"
+      "confidence_pct": 89,
+      "strongest_evidence": "افزایش ورود نقدینگی به صندوق‌های طلا (Gold ETFs) و تثبیت پوزیشن‌های خرید نهادی",
+      "primary_counterpoint": "کاهش حجم معاملات خرده‌فروشی",
+      "data_gap": "گزارش هفتگی تعهدات معامله‌گران"
     }
   },
   "risk_manager_gate": {
@@ -55,17 +55,17 @@
       {
         "risk": "نوسانات بالای بازگشایی سشن نیویورک",
         "severity": "HIGH",
-        "rationale": "بازگشایی سشن نیویورک می‌تواند با حجم بالا و حرکات ناگهانی قیمت طلا را تحت فشار قرار دهد."
+        "rationale": "حجم سنگین نقدینگی ورودی می‌تواند منجر به اسپایک‌های کوتاه‌مدت شود."
       },
       {
-        "risk": "فاصله تا حد ابطال ساختاری",
-        "severity": "HIGH",
-        "rationale": "اگر قیمت به زیر سطح 4450 دلار سقوط کند، حد ابطال ساختاری در چارچوب 4‑ساعته شکسته می‌شود."
+        "risk": "فاصله قیمت از میانگین متحرک ۵۰ روزه",
+        "severity": "MEDIUM",
+        "rationale": "احتمال اصلاح زمانی یا قیمتی برای کاهش هیجان خرید."
       }
     ],
     "gate_upgrade_conditions": [
-      "تثبیت کندل ۴ ساعته بالای مقاومت کلیدی",
-      "حفظ حمایت خط روند صعودی در سشن لندن"
+      "تثبیت کندل ۴ ساعته بالاتر از سقف اخیر",
+      "حفظ حمایت $4,500 در صورت پولبک قیمتی"
     ]
   }
 }
