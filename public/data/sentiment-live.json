@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-17 21:16:08",
+    "generated_at": "2026-12-18 02:55:20",
     "timezone": "Asia/Tehran (UTC+03:30)",
     "ai_engine": "Google Gemini 2.5 Flash",
     "fear_and_greed": {
@@ -17,9 +17,9 @@
     "XAUUSD": {
       "symbol": "XAUUSD",
       "name": "Gold / US Dollar",
-      "updatedAt": "2026-12-17 21:16:08",
-      "price": 3717.2,
-      "priceMove": 0.75,
+      "updatedAt": "2026-12-18 02:55:20",
+      "price": 3711.7,
+      "priceMove": 0.6,
       "overallBullish": 77,
       "overallBearish": 23,
       "sentimentStatus": "Strong Bullish Institutional Accumulation",
@@ -65,9 +65,9 @@
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
-      "updatedAt": "2026-12-17 21:16:08",
-      "price": 1.0715,
-      "priceMove": -0.44,
+      "updatedAt": "2026-12-18 02:55:20",
+      "price": 1.0733,
+      "priceMove": -0.27,
       "overallBullish": 43,
       "overallBearish": 57,
       "sentimentStatus": "Moderate Bearish Institutional Distribution",
@@ -113,9 +113,9 @@
     "GBPUSD": {
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
-      "updatedAt": "2026-12-17 21:16:08",
-      "price": 1.277,
-      "priceMove": -1.07,
+      "updatedAt": "2026-12-18 02:55:20",
+      "price": 1.2792,
+      "priceMove": -0.9,
       "overallBullish": 47,
       "overallBearish": 53,
       "sentimentStatus": "Moderate Institutional Short Pressure",
@@ -161,9 +161,9 @@
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "US Dollar / Japanese Yen",
-      "updatedAt": "2026-12-17 21:16:08",
-      "price": 161.574,
-      "priceMove": 0.01,
+      "updatedAt": "2026-12-18 02:55:20",
+      "price": 161.488,
+      "priceMove": -0.04,
       "overallBullish": 68,
       "overallBearish": 32,
       "sentimentStatus": "Strong Bullish Carry Dynamics",
