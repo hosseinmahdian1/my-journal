@@ -1,7 +1,7 @@
 {
-  "updated_at_utc": "2026-12-17T23:25:19.427Z",
-  "updated_at_tehran": "2026-12-18 02:55:19",
-  "timestamp_epoch": 1797549920416,
+  "updated_at_utc": "2026-12-18T04:30:19.811Z",
+  "updated_at_tehran": "2026-12-18 08:00:19",
+  "timestamp_epoch": 1797568220189,
   "quotes": {
     "XAUUSD": {
       "symbol": "XAUUSD",
@@ -13,7 +13,7 @@
     "DXY": {
       "symbol": "DXY",
       "name": "US Dollar Index",
-      "price": 106.03,
+      "price": 105.97,
       "change_pct": -0.35,
       "is_bullish": false
     },
