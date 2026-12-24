@@ -1,10 +1,10 @@
 {
-  "generated_at_utc": "2026-12-24T15:29:58.204Z",
-  "generated_at_tehran": "2026-12-24 18:59:58",
+  "generated_at_utc": "2026-12-24T21:06:54.106Z",
+  "generated_at_tehran": "2026-12-25 00:36:54",
   "ai_engine": "Google Gemini 2.5 Flash",
   "market_snapshot": {
     "gold_spot": 4520,
-    "dxy": 105.98,
+    "dxy": 106.06,
     "us10y": 4.18
   },
   "executive_decision": {
@@ -13,8 +13,8 @@
     "decision_confidence_pct": 86,
     "confidence_in_wait_pct": 78,
     "risk_manager_disposition": "ACTIVE_GUARD",
-    "one_paragraph_thesis_fa": "انس جهانی طلا در قیمت $4520 با توجه به افت شاخص دلار DXY به محدوده 105.98 در فاز پرقدرت صعودی قرار دارد. ساختار مارکت در تایم‌فریم‌های ۴ ساعته و روزانه کاملاً بولیش بوده و انباشت سفارشات نهادی در پولبک‌ها پیشنهاد می‌شود.",
-    "one_paragraph_thesis_en": "Gold spot at $4520 demonstrates robust upward momentum supported by DXY softening to 105.98. Institutional order flow favors accumulating on structure pullbacks with tight risk controls.",
+    "one_paragraph_thesis_fa": "انس جهانی طلا در قیمت $4520 با توجه به افت شاخص دلار DXY به محدوده 106.06 در فاز پرقدرت صعودی قرار دارد. ساختار مارکت در تایم‌فریم‌های ۴ ساعته و روزانه کاملاً بولیش بوده و انباشت سفارشات نهادی در پولبک‌ها پیشنهاد می‌شود.",
+    "one_paragraph_thesis_en": "Gold spot at $4520 demonstrates robust upward momentum supported by DXY softening to 106.06. Institutional order flow favors accumulating on structure pullbacks with tight risk controls.",
     "next_review_trigger": "شکست مقاومت کلیدی یا بازگشایی سشن نیویورک"
   },
   "specialists": {
@@ -28,7 +28,7 @@
     "fundamental_analyst": {
       "bias": "BULLISH",
       "confidence_pct": 85,
-      "strongest_evidence": "تضعیف شاخص دلار DXY به 105.98 و کاهش بازده اوراق قرضه آمریکا",
+      "strongest_evidence": "تضعیف شاخص دلار DXY به 106.06 و کاهش بازده اوراق قرضه آمریکا",
       "primary_counterpoint": "احتمال سخنرانی هاوکیش اعضای فدرال رزرو",
       "data_gap": "داده‌های نهایی اشتغال NFP"
     },
