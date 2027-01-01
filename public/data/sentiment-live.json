@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2027-01-01 15:47:39",
+    "generated_at": "2027-01-02 01:30:01",
     "timezone": "Asia/Tehran (UTC+03:30)",
     "ai_engine": "Google Gemini 2.5 Flash",
     "fear_and_greed": {
@@ -17,7 +17,7 @@
     "XAUUSD": {
       "symbol": "XAUUSD",
       "name": "Gold / US Dollar",
-      "updatedAt": "2027-01-01 15:47:39",
+      "updatedAt": "2027-01-02 01:30:01",
       "price": 3588.9,
       "priceMove": -0.39,
       "overallBullish": 77,
@@ -65,7 +65,7 @@
     "EURUSD": {
       "symbol": "EURUSD",
       "name": "Euro / US Dollar",
-      "updatedAt": "2027-01-01 15:47:39",
+      "updatedAt": "2027-01-02 01:30:01",
       "price": 1.0552,
       "priceMove": -1.36,
       "overallBullish": 42,
@@ -113,7 +113,7 @@
     "GBPUSD": {
       "symbol": "GBPUSD",
       "name": "British Pound / US Dollar",
-      "updatedAt": "2027-01-01 15:47:39",
+      "updatedAt": "2027-01-02 01:30:01",
       "price": 1.2667,
       "priceMove": -0.93,
       "overallBullish": 48,
@@ -161,7 +161,7 @@
     "USDJPY": {
       "symbol": "USDJPY",
       "name": "US Dollar / Japanese Yen",
-      "updatedAt": "2027-01-01 15:47:39",
+      "updatedAt": "2027-01-02 01:30:01",
       "price": 162.55,
       "priceMove": 0.4,
       "overallBullish": 68,
